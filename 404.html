@@ -46,7 +46,8 @@ body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 .e-m .w{width:100%;padding-top:56px;padding-bottom:72px}
 .e-s{display:block;width:44px;margin-bottom:28px}
 .e-m h1{max-width:640px;margin-bottom:18px}
-.e-m p.l{color:var(--tx);max-width:520px;margin-bottom:32px}
+.e-m p.l{color:var(--tx);max-width:none;margin-bottom:32px}
+@media(min-width:700px){.e-m p.l{white-space:nowrap}}
 .e-b{display:flex;flex-wrap:wrap;gap:14px}
 @media(max-width:560px){.e-b .btn{width:100%}}
 </style>
